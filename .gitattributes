@@ -1,2 +1,4 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+*.mp3 filter=lfs diff=lfs merge=lfs -text
+CrystalBallDJ[[:space:]]Machine/Library/PackageCache/com.unity.burst@6bb9aca3ef38/.Runtime/libburst-llvm-19.dylib filter=lfs diff=lfs merge=lfs -text
